@@ -1,0 +1,6 @@
+{
+  "name": "Dan Sai Adventure",
+  "description": "Dan Sai Adventure - A beautiful action-adventure game themed around the traditional Phi Ta Khon Festival of Dan Sai district, Loei, Thailand. Includes customizable keyboard and touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
